@@ -1,0 +1,15 @@
+<resources>
+ <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+  <item name="android:fontFamily">sans</item>
+  <item name="android:windowLightStatusBar">true</item>
+  <item name="android:statusBarColor">#FAF9F7</item>
+  <item name="android:windowLightNavigationBar">true</item>
+  <item name="android:navigationBarColor">#FFFFFF</item>
+  <item name="android:colorAccent">#F26250</item>
+ </style>
+ <color name="peach">#FF705D</color>
+ <string name="widget_desc">在桌面查看置顶纪念日的天数</string>
+ <string name="compact_desc">小尺寸纪念日天数卡片</string>
+ <string name="wide_name">拾日 · 插画</string>
+ <string name="compact_name">拾日 · 简约</string>
+</resources>
